@@ -1,0 +1,19 @@
+.update-img {
+    width: 100px;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15)), url('/media/hero.svg');
+    background-position: center;
+    background-size: cover;
+    min-height: 60vh;
+}
+
+.brand-accent {
+    color: #b91c1c;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
